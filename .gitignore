@@ -1,0 +1,9 @@
+# Abaikan gambar hasil unggahan pengguna, pertahankan folder uploads
+/assets/uploads/*
+!/assets/uploads/.gitkeep
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+*.tmp
+.vscode/
